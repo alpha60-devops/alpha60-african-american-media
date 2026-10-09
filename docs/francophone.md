@@ -36,7 +36,14 @@ French Southern Territories (ATF); Burundi (BDI); Benin (BEN); Burkina Faso (BFA
 
 ## Cumulative comparison
 
-Lupin 02 and 03 are recorded as French productions with explicit non-USA production. Both Black Panther films have explicit USA production. Production classification comes from the reviewed slice evidence, not from inferred citizenship.
+**Definition update, 2026-10-08:** this September 24 comparison retains its
+original production-country rule and frozen measurements. Under the expanded
+[USA Production rule](https://alpha60-devops.github.io/alpha60-results/docs/platforms-distributors-ott-vendors.html),
+Lupin 02 and 03 now qualify through Netflix's U.S. platform classification.
+Their French production origin remains unchanged. The historical comparison
+below is not a current USA Production eligibility list.
+
+Under the September definition, Lupin 02 and 03 were recorded as French productions with explicit non-USA production. Both Black Panther films have explicit USA production. Production classification comes from the reviewed slice evidence, not from inferred citizenship.
 
 
 {::nomarkdown}
