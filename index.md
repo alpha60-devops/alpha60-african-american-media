@@ -93,7 +93,7 @@ links to an example from this group's `data/` directory.
   - `<collection-key>.json` — Descriptive source metadata.
 - [JSON field documentation](docs/data-json.2026.html)
 
-### [Source](https://github.com/alpha60-devops/alpha60-african-american-media/tree/main/data)
+### [Source](https://github.com/alpha60-devops/alpha60-results-black-led/tree/main/data)
 
 
 <!-- - [analysis notebook](/notebooks/analysis_2025.ipynb) -->
