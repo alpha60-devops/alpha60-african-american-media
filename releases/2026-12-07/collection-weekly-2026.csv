@@ -1,0 +1,40 @@
+sample,week,start,end,downloaders,coverage
+his-and-hers-2026-01,1,2026-01-08,2026-01-14,1969402,coverage unverified
+his-and-hers-2026-01,2,2026-01-15,2026-01-21,4304799,coverage unverified
+his-and-hers-2026-01,3,2026-01-22,2026-01-28,6578425,coverage unverified
+his-and-hers-2026-01,4,2026-01-29,2026-02-04,8752947,coverage unverified
+his-and-hers-2026-01,5,2026-02-05,2026-02-11,10984366,coverage unverified
+his-and-hers-2026-01,6,2026-02-12,2026-02-18,13327975,coverage unverified
+his-and-hers-2026-01,7,2026-02-19,2026-02-25,15512387,coverage unverified
+his-and-hers-2026-01,8,2026-02-26,2026-03-04,17300747,coverage unverified
+his-and-hers-2026-01,9,2026-03-05,2026-03-11,19134979,coverage unverified
+his-and-hers-2026-01,10,2026-03-12,2026-03-18,20968229,coverage unverified
+his-and-hers-2026-01,11,2026-03-19,2026-03-25,22834585,coverage unverified
+his-and-hers-2026-01,12,2026-03-26,2026-04-01,24686589,coverage unverified
+his-and-hers-2026-01,13,2026-04-02,2026-04-08,26491386,coverage unverified
+his-and-hers-2026-01,14,2026-04-09,2026-04-15,28343447,coverage unverified
+his-and-hers-2026-01,15,2026-04-16,2026-04-22,30117829,coverage unverified
+his-and-hers-2026-01,16,2026-04-23,2026-04-29,31725473,coverage unverified
+his-and-hers-2026-01,17,2026-04-30,2026-05-06,33289462,coverage unverified
+his-and-hers-2026-01,18,2026-05-07,2026-05-13,34790332,coverage unverified
+his-and-hers-2026-01,19,2026-05-14,2026-05-20,36551410,coverage unverified
+his-and-hers-2026-01,20,2026-05-21,2026-05-27,38319362,coverage unverified
+his-and-hers-2026-01,21,2026-05-28,2026-06-03,40033061,coverage unverified
+his-and-hers-2026-01,22,2026-06-04,2026-06-10,41473184,coverage unverified
+his-and-hers-2026-01,23,2026-06-11,2026-06-17,43083926,coverage unverified
+his-and-hers-2026-01,24,2026-06-18,2026-06-24,44841493,coverage unverified
+industry-401,1,2026-01-12,2026-01-18,384599,no reported gap
+industry-401,2,2026-01-19,2026-01-25,1259628,no reported gap
+industry-401,3,2026-01-26,2026-02-01,2658984,no reported gap
+industry-401,4,2026-02-02,2026-02-08,3940033,no reported gap
+industry-401,5,2026-02-09,2026-02-15,5288549,no reported gap
+industry-401,6,2026-02-16,2026-02-22,6660025,no reported gap
+industry-401,7,2026-02-23,2026-03-01,7786967,no reported gap
+industry-401,8,2026-03-02,2026-03-08,9005461,no reported gap
+industry-401,9,2026-03-09,2026-03-15,10247219,no reported gap
+industry-401,10,2026-03-16,2026-03-22,11465755,no reported gap
+industry-401,11,2026-03-23,2026-03-29,12729728,sampling gap
+industry-401,12,2026-03-30,2026-04-05,13965245,no reported gap
+industry-401,13,2026-04-06,2026-04-12,15130859,no reported gap
+industry-401,14,2026-04-13,2026-04-19,16357903,no reported gap
+industry-401,15,2026-04-20,2026-04-26,17446710,no reported gap

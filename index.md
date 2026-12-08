@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Black-Led"
+title: "African American Media"
 author: "Benjamin De Kosnik <bkoz@gnu.org>"
-description: "Analysis of Black-Led peer-to-peer distribution"
+description: "Analysis of African American Media peer-to-peer distribution"
 ---
 
 {::nomarkdown}
@@ -12,6 +12,10 @@ description: "Analysis of Black-Led peer-to-peer distribution"
 </div>
 {:/}
 
+
+{::nomarkdown}
+{% include collection-overview.html %}
+{:/}
 
 ## About
 
@@ -24,7 +28,7 @@ project.
 
 ## Historical curated Black-led roster
 
-The definition and list in this section describe the original curated roster. The Round 3 analyses below preserve their September 24, 2026 definitions and inputs. The October 8 USA Production rule additionally accepts a confirmed U.S. commissioner or platform; those historical comparisons have not been reselected under that rule.
+The definition here and the itemized samples above describe the original curated roster. The Round 3 analyses below preserve their September 24, 2026 definitions and inputs. The October 8 USA Production rule additionally accepts a confirmed U.S. commissioner or platform; those historical comparisons have not been reselected under that rule.
 
 Definition: Texts produced by US production companies (co-productions are acceptable as long as one major partner is a US company) that feature African American characters, actors, creators, and/or storylines. A text does not need all four (Black characters, actors, creators, and/or storylines) to qualify.
 
@@ -36,12 +40,11 @@ Edge cases to consider: Queen Charlotte. English characters, English actors, US 
 Sample dates: 2017 to 2026
 
 <div style="height: 50px;"></div>
-{% include black-led-media-objects-list.html %}
 <div style="height: 50px;"></div>
 
 
 ## Results, Commentary
-- [Black-Led](docs/black.html)
+- [African American Media · weekly and geographic comparisons](docs/african-american-media.html)
 
 <!-- BEGIN mellon-7.7 -->
 
@@ -90,7 +93,7 @@ links to an example from this group's `data/` directory.
   - `<collection-key>.json` — Descriptive source metadata.
 - [JSON field documentation](docs/data-json.2026.html)
 
-### [Source](https://github.com/alpha60-devops/alpha60-results-black-led/tree/main/data)
+### [Source](https://github.com/alpha60-devops/alpha60-african-american-media/tree/main/data)
 
 
 <!-- - [analysis notebook](/notebooks/analysis_2025.ipynb) -->

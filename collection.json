@@ -1,0 +1,290 @@
+{
+  "id": "african-american-media",
+  "title": "African American Media",
+  "repository": "alpha60-african-american-media",
+  "original": "alpha60-results-black-led",
+  "revision": "7cd48d36c47bfdaa656aeb0937c55dbd55d4cd79",
+  "aliases": [
+    "Black-led",
+    "African American Media"
+  ],
+  "scope": "The historical curated roster of U.S.-produced works with African American characters, actors, creators or storylines.",
+  "study": "docs/african-american-media.html",
+  "question": "How do Black Panther and Wakanda Forever compare over their sampled weeks and across countries?",
+  "pair": [
+    "black-panther",
+    "black-panther-wakanda-forever"
+  ],
+  "labels": [
+    "Black Panther",
+    "Wakanda Forever"
+  ],
+  "notes": "This edition retains the original 88-entry selection. The four historical Mellon 7.7 studies each state their own membership rule. The romance study covers 382 media objects in the broader Round 3 Black-led cohort.",
+  "samples": [
+    {
+      "sample": "abbott-elementary-113"
+    },
+    {
+      "sample": "acolyte-101"
+    },
+    {
+      "sample": "acolyte-107"
+    },
+    {
+      "sample": "all-the-old-knives"
+    },
+    {
+      "sample": "altered-carbon-02"
+    },
+    {
+      "sample": "american-fiction"
+    },
+    {
+      "sample": "atlanta-301"
+    },
+    {
+      "sample": "atlanta-410"
+    },
+    {
+      "sample": "beacon-23-101"
+    },
+    {
+      "sample": "beacon-23-108"
+    },
+    {
+      "sample": "bear-02"
+    },
+    {
+      "sample": "bear-03"
+    },
+    {
+      "sample": "bear-04"
+    },
+    {
+      "sample": "beverly-hills-cop-axel-f"
+    },
+    {
+      "sample": "blackaf-01"
+    },
+    {
+      "sample": "black-is-king"
+    },
+    {
+      "sample": "black-monday-110"
+    },
+    {
+      "sample": "black-panther"
+    },
+    {
+      "sample": "black-panther-wakanda-forever"
+    },
+    {
+      "sample": "blink-twice"
+    },
+    {
+      "sample": "changeling-108"
+    },
+    {
+      "sample": "coming-2-america"
+    },
+    {
+      "sample": "da-5-bloods"
+    },
+    {
+      "sample": "debris-113"
+    },
+    {
+      "sample": "dolemite-is-my-name"
+    },
+    {
+      "sample": "dope-thief-101"
+    },
+    {
+      "sample": "duster-101"
+    },
+    {
+      "sample": "duster-106"
+    },
+    {
+      "sample": "euphoria-208"
+    },
+    {
+      "sample": "euphoria-special"
+    },
+    {
+      "sample": "falcon-and-the-winter-soldier-101"
+    },
+    {
+      "sample": "falcon-and-the-winter-soldier-106"
+    },
+    {
+      "sample": "full-circle-01"
+    },
+    {
+      "sample": "gen-v-101"
+    },
+    {
+      "sample": "gen-v-201"
+    },
+    {
+      "sample": "gen-v-206"
+    },
+    {
+      "sample": "good-fight-301"
+    },
+    {
+      "sample": "good-fight-407"
+    },
+    {
+      "sample": "hamilton"
+    },
+    {
+      "sample": "harder-they-fall"
+    },
+    {
+      "sample": "highest-2-lowest"
+    },
+    {
+      "sample": "high-fidelity-01"
+    },
+    {
+      "sample": "high-flying-bird"
+    },
+    {
+      "sample": "his-and-hers-2026-01"
+    },
+    {
+      "sample": "im-a-virgo-01"
+    },
+    {
+      "sample": "industry-401"
+    },
+    {
+      "sample": "intergalactic-01"
+    },
+    {
+      "sample": "ironheart-01"
+    },
+    {
+      "sample": "jeen-yuhs-01"
+    },
+    {
+      "sample": "killer-2024"
+    },
+    {
+      "sample": "kimi"
+    },
+    {
+      "sample": "kindred-01"
+    },
+    {
+      "sample": "lovebirds"
+    },
+    {
+      "sample": "lovecraft-country-101"
+    },
+    {
+      "sample": "luke-cage-02"
+    },
+    {
+      "sample": "madness-01"
+    },
+    {
+      "sample": "malcolm-and-marie"
+    },
+    {
+      "sample": "mid-century-modern-01"
+    },
+    {
+      "sample": "mother-android"
+    },
+    {
+      "sample": "mr-and-mrs-smith-2024-01"
+    },
+    {
+      "sample": "no-sudden-move"
+    },
+    {
+      "sample": "one-night-in-miami"
+    },
+    {
+      "sample": "oprah-meghan-harry"
+    },
+    {
+      "sample": "orange-is-the-new-black-06"
+    },
+    {
+      "sample": "orange-is-the-new-black-07"
+    },
+    {
+      "sample": "outside-the-wire"
+    },
+    {
+      "sample": "pose-307"
+    },
+    {
+      "sample": "random-acts-of-flyness-106"
+    },
+    {
+      "sample": "sean-combs-the-reckoning"
+    },
+    {
+      "sample": "silo-201"
+    },
+    {
+      "sample": "sinners-2025"
+    },
+    {
+      "sample": "sly-lives"
+    },
+    {
+      "sample": "snowpiercer-401"
+    },
+    {
+      "sample": "special-ops-lioness-201"
+    },
+    {
+      "sample": "spider-man-across-the-spider-verse"
+    },
+    {
+      "sample": "star-trek-discovery-101"
+    },
+    {
+      "sample": "star-trek-discovery-201"
+    },
+    {
+      "sample": "summer-of-soul"
+    },
+    {
+      "sample": "tenet"
+    },
+    {
+      "sample": "they-cloned-tyrone"
+    },
+    {
+      "sample": "true-detective-301"
+    },
+    {
+      "sample": "true-detective-308"
+    },
+    {
+      "sample": "twisted-metal-01"
+    },
+    {
+      "sample": "underground-railroad-01"
+    },
+    {
+      "sample": "upload-01"
+    },
+    {
+      "sample": "watchmen-104"
+    },
+    {
+      "sample": "watchmen-109"
+    },
+    {
+      "sample": "witcher-blood-origin-01"
+    }
+  ],
+  "release": "2026-12-07"
+}
