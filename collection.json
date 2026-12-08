@@ -2,7 +2,7 @@
   "id": "african-american-media",
   "title": "African American Media",
   "repository": "alpha60-african-american-media",
-  "original": "alpha60-results-black-led",
+  "original": "alpha60-results-african-american-media",
   "revision": "7cd48d36c47bfdaa656aeb0937c55dbd55d4cd79",
   "aliases": [
     "Black-led",
@@ -286,5 +286,5 @@
       "sample": "witcher-blood-origin-01"
     }
   ],
-  "release": "2026-12-07"
+  "release": "2026-12-08"
 }

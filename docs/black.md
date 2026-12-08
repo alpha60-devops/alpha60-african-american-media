@@ -4,7 +4,7 @@ title: "African American Media"
 destination: https://alpha60-devops.github.io/alpha60-african-american-media/docs/african-american-media.html
 ---
 
-<p id="black-led"><a href="https://alpha60-devops.github.io/alpha60-african-american-media/docs/african-american-media.html#black-led">Black-Led</a></p>
+<p id="black-led"><a href="https://alpha60-devops.github.io/alpha60-african-american-media/docs/african-american-media.html#black-led">African American Media</a></p>
 <p id="graphs"><a href="https://alpha60-devops.github.io/alpha60-african-american-media/docs/african-american-media.html#graphs">Graphs</a></p>
 <p id="maps"><a href="https://alpha60-devops.github.io/alpha60-african-american-media/docs/african-american-media.html#maps">Maps</a></p>
 <p id="tables"><a href="https://alpha60-devops.github.io/alpha60-african-american-media/docs/african-american-media.html#tables">Tables</a></p>

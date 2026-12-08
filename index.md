@@ -26,7 +26,9 @@ event as a file or archive. *Sharing* means the BitTorrent peer-to-peer file
 sharing protocol. This is part of the long-term [Alpha60](https://alpha60.co/)
 project.
 
-## Historical curated Black-led roster
+<span id="historical-curated-black-led-roster"></span>
+
+## Historical African American Media roster
 
 The definition here and the itemized samples above describe the original curated roster. The Round 3 analyses below preserve their September 24, 2026 definitions and inputs. The October 8 USA Production rule additionally accepts a confirmed U.S. commissioner or platform; those historical comparisons have not been reselected under that rule.
 

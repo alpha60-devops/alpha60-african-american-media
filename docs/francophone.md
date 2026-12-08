@@ -10,7 +10,7 @@ description: "Mellon 7.7: Francophone countries: Lupin and Black Panther"
 <link rel="stylesheet" href="../resources/mellon-7.7-analysis.css">
 {:/}
 
-[Black-led results](../index.html) · [M1](francophone.html) · [M2](anglophone.html) · [M3](romance-genre.html) · [M4](wakanda-forever.html)
+[African American Media](../index.html) · [M1](francophone.html) · [M2](anglophone.html) · [M3](romance-genre.html) · [M4](wakanda-forever.html)
 
 # Francophone countries: Lupin and Black Panther
 
