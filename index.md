@@ -5,6 +5,7 @@ author: "Benjamin De Kosnik <bkoz@gnu.org>"
 description: "Analysis of African American Media peer-to-peer distribution"
 ---
 
+
 {::nomarkdown}
 <img src="resources/a60-logo-block-gray.simple.svg?sanitize=true" height="50" width="100">
 
@@ -12,10 +13,6 @@ description: "Analysis of African American Media peer-to-peer distribution"
 </div>
 {:/}
 
-
-{::nomarkdown}
-{% include collection-overview.html %}
-{:/}
 
 ## About
 
@@ -26,46 +23,25 @@ event as a file or archive. *Sharing* means the BitTorrent peer-to-peer file
 sharing protocol. This is part of the long-term [Alpha60](https://alpha60.co/)
 project.
 
-<span id="historical-curated-black-led-roster"></span>
+## African American Media
 
-## Historical African American Media roster
+This collection covers U.S.-produced works featuring African American characters, actors, creators, or storylines. A co-production qualifies when a major partner is a U.S. production company. See the [set definition and current results](docs/african-american-media.html#set-definition).
 
-The definition here and the itemized samples above describe the original curated roster. The Round 3 analyses below preserve their September 24, 2026 definitions and inputs. The October 8 USA Production rule additionally accepts a confirmed U.S. commissioner or platform; those historical comparisons have not been reselected under that rule.
+Annual cohorts: 2017 to 2026. Observation dates vary by media object.
 
-Definition: Texts produced by US production companies (co-productions are acceptable as long as one major partner is a US company) that feature African American characters, actors, creators, and/or storylines. A text does not need all four (Black characters, actors, creators, and/or storylines) to qualify.
-
-This excludes: texts that are not produced by US production companies (regardless of African American involvement otherwise); texts that exclusively feature non-US Black characters, actors, creators, and/or storylines (e.g. a Black British actor would not be counted).
-
-Edge cases to consider: Queen Charlotte. English characters, English actors, US creators. And so while a text doesn’t need to meet all four Black criteria, it likely has to meet more than one…
-
-
-Sample dates: 2017 to 2026
-
-<div style="height: 50px;"></div>
+<div style="height: 50px;"><span id="historical-curated-black-led-roster"></span><span id="historical-african-american-media-roster"></span></div>
+{% include african-american-media-objects-list.html %}
 <div style="height: 50px;"></div>
 
 
 ## Results, Commentary
-- [African American Media · weekly and geographic comparisons](docs/african-american-media.html)
-
-<!-- BEGIN mellon-7.7 -->
-
-### Round 3 analyses — Mellon 7.7
-
-These four studies use the [current Round 3 Black-led and African-led-global slices](https://alpha60-devops.github.io/alpha60-results/docs/slices.html). M3 covers all 382 confirmed Black-led media objects, a broader cohort than the historical curated roster above.
-
-- [Francophone countries: Lupin and Black Panther](docs/francophone.html)
+- <span id="annual-geographic-rankings"></span>[Africa-60 regional rankings](https://alpha60-devops.github.io/alpha60-results/docs/region-top-africa-60.html)
+- [African American Media](docs/african-american-media.html)
+- [Black Panther and Wakanda Forever: weekly and geographic comparisons](docs/african-american-media.html#weekly-comparison)
+- <span id="round-3-analyses--mellon-77"></span>[Francophone countries: Lupin and Black Panther](docs/francophone.html)
 - [Anglophone countries and USA production](docs/anglophone.html)
-- [Romance and Africa60: the full Black-led cohort](docs/romance-genre.html)
+- [Romance and Africa60: the full Round 3 Black-led cohort](docs/romance-genre.html)
 - [Black Panther, Ironheart and Eyes of Wakanda in Africa60](docs/wakanda-forever.html)
-
-<!-- END mellon-7.7 -->
-
-### Annual geographic rankings
-
-- [Africa-60 regional rankings](https://alpha60-devops.github.io/alpha60-results/docs/region-top-africa-60.html)
-
-This ranking covers the full 2017–2026 annual collection.
 
 <div style="height: 50px;"></div>
 
@@ -74,12 +50,9 @@ This ranking covers the full 2017–2026 annual collection.
 
 ### Forms
 
-The files below are this group's published measurements. The itemized links
-above open annual sample-cache audits, which may describe newer exports or
-different observation windows. Check the sample dates when comparing sources.
+The [report downloads](docs/african-american-media.html#data-and-method) contain the roster, weekly observations, country counts and dated source manifest. The itemized links above open an annual audit for the same observation window or the original cumulative data.
 
-Replace `<collection-key>` with a key from the group list above. Each form
-links to an example from this group's `data/` directory.
+Each form links to an example from this collection’s `data/` directory.
 
 - [Cumulative measurements (JSON)](data/abbott-elementary-113-cumulative.json)
   - `<collection-key>-cumulative.json` — Collection totals and cumulative summaries.
@@ -95,10 +68,8 @@ links to an example from this group's `data/` directory.
   - `<collection-key>.json` — Descriptive source metadata.
 - [JSON field documentation](docs/data-json.2026.html)
 
-### [Source](https://github.com/alpha60-devops/alpha60-african-american-media/tree/main/data)
+### [Source](https://github.com/alpha60-devops/alpha60-results-african-american-media/tree/main/data)
 
-
-<!-- - [analysis notebook](/notebooks/analysis_2025.ipynb) -->
 
 {::nomarkdown}
 <svg width="100" height=100>

@@ -2,73 +2,59 @@
 layout: default
 title: "African American Media"
 author: "Benjamin De Kosnik <bkoz@gnu.org>"
-description: "Analysis of African American Media peer-to-peer distribution"
+description: "African American Media sampling windows, weekly downloader counts and geographic observations"
 ---
 
-
 {::nomarkdown}
-<img src="../resources/a60-logo-block-gray.simple.svg?sanitize=true" height="50" width="100">
+{% include media-report-heading.html %}
 {:/}
 
-<script defer type="text/javascript" crossorigin="anonymous" id="geojson-map"
-    src="../resources/izzi-map-leaflet-geojson-v7.3.js">
-</script>
-
-<!-- Preload the CSS without blocking rendering -->
-<link rel="preload" href="../resources/izzi-table-wcag-22.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-
-<!-- Fallback for users who have JavaScript disabled -->
-<noscript>
-  <link rel="stylesheet" href="../resources/izzi-table-wcag-22.css">
-</noscript>
-
-<div style="height: 50px;"></div>
-
-
-<span id="black-led"></span>
+[African American Media results](../index.html)
 
 # African American Media
 
-{::nomarkdown}
-{% include collection-comparison.html %}
-{:/}
+{% assign publication = site.data.publication -%}
+{% assign cohorts = publication.samples | group_by_exp: 'sample', 'sample.start | slice: 0, 4' | sort: 'name' -%}
+{% assign release = '../releases/' | append: publication.release | append: '/' -%}
+
+## Set definition
+
+<span id="black-led"></span>The historical roster covers works produced by a U.S. company that feature African American characters, actors, creators, or storylines. Co-productions qualify when a major partner is a U.S. production company. Works produced exclusively outside the U.S. fall outside this roster.
+
+**{{ publication.sample_count }} samples and {{ publication.weekly_observations }} weekly observations**, from {{ publication.start }} to {{ publication.end }}. Each cohort below groups samples by the year its observation window began. The four Mellon 7.7 studies identify their own September 2026 selection rules. The romance study used the broader Round 3 Black-led cohort of 382 media objects.
+
+| Cohort | Samples |
+| --- | ---: |
+{% for cohort in cohorts -%}
+| {{ cohort.name }} | {{ cohort.size }} |
+{% endfor %}
+
 <div style="height: 50px;"></div>
 
 ## Graphs
 
-<script type="text/javascript" crossorigin="anonymous" id="graph-hover"
-	src="../resources/izzi-graph-hover-txt-polyline-red.js">
-</script>
+Each line follows one sample from its first observed week. All ten cohort figures use the same vertical scale. Values are raw cumulative-prefix downloader counts. Gaps mark missing observations. Select a line to highlight it, or open the weekly values for exact counts and coverage.
+
+{% for cohort in cohorts %}
+### {{ cohort.name }}
+
+{% assign name = 'collection-weekly-' | append: cohort.name -%}
+{% assign svg = name | append: '.svg' -%}
+{::nomarkdown}
+<figure class="aam-graph">
+{% include {{ svg }} %}
+<figcaption>{{ cohort.name }} cohort. <a href="{{ release }}{{ svg }}">Download SVG</a> · <a href="{{ release }}{{ name }}.csv">Weekly values (CSV)</a> · <a href="{{ name }}.html">Observation windows and coverage</a>.</figcaption>
+</figure>
+{:/}
+{% endfor %}
 
 {::nomarkdown}
-{% include blackled-downloads-by-week-normalized-start.svg %}
+{% include collection-comparison.html %}
 {:/}
-<div style="height: 50px;"></div>
-
-
-## Maps
-
-<script type="text/javascript" crossorigin="anonymous" id="geojson-map"
-	src="../resources/izzi-leaflet-map-geojson.js">
-</script>
-
-{% include blackled-image-table.md %}
-<div style="height: 50px;"></div>
-
 
 ## Tables
 
-<script defer type="text/javascript" crossorigin="anonymous" id="table-sort"
-    src="../resources/izzi-table-sort-wcag-22.js">
-</script>
-
-<!-- Preload the CSS without blocking rendering -->
-<link rel="preload" href="../resources/izzi-table-sort-wcag-22.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-
-<!-- Fallback for users who have JavaScript disabled -->
-<noscript>
-  <link rel="stylesheet" href="../resources/izzi-table-sort-wcag-22.css">
-</noscript>
+The archived aggregate and itemized tables report their own observation dates. The geographic tables give the U.S. week checkpoints and regional shares for Africa and Asia. The dated roster records the window used for each sample in the graphs above.
 
 {% include blackled-meta-collection-table.html %}
 <div style="height: 50px;"></div>
@@ -83,19 +69,26 @@ description: "Analysis of African American Media peer-to-peer distribution"
 <div style="height: 50px;"></div>
 
 {% include black-led-geo-slices-asia.html %}
-<div style="height: 50px;"></div>
 
+### Maps
 
-## Commentary, Questions
+<script defer src="../resources/izzi-leaflet-map-geojson.js"></script>
 
-### Africa 60 Most Popular
+{% include blackled-image-table.md %}
 
-Media objects with black females in romantic roles over-perform in Africa, witness the high percentages of African traffic for *lovebirds* and the *queen charlotte* media objects.
+## Data and method
 
-Given this, results for still-sampling media objects that meet this criteria look to be over-performers as well: *bridgerton-04.1*, and *his-and-hers* will be watched closely to see if they fit this pattern.
+- [Sample roster and observation windows (CSV)]({{ release }}roster.csv)
+- [Weekly downloader counts and coverage (CSV)]({{ release }}weekly.csv)
+- [Country counts and worldwide shares for the paired samples (CSV)]({{ release }}countries.csv)
+- [Dated manifest with source revisions, checksums and renderer (JSON)]({{ release }}manifest.json)
+- [Earlier normalized weekly graph (SVG)](https://raw.githubusercontent.com/alpha60-devops/alpha60-results-african-american-media/7cd48d36c47bfdaa656aeb0937c55dbd55d4cd79/_includes/blackled-downloads-by-week-normalized-start.svg)
+- [JSON field documentation](data-json.2026.html)
 
-{::nomarkdown}
-<svg width="100" height=100>
-    <circle cx="20" cy="50" r="10" fill="black"/>
-</svg>
-{:/}
+Annual audits match the sample key and both observation dates. When the dates differ, the roster links to the collection’s cumulative measurements. Weekly values use the reported cumulative counts through each week. The same torrent can contribute in successive weeks.
+
+### Commentary, Questions
+
+#### Africa 60 Most Popular
+
+The historical commentary highlighted *The Lovebirds* and *Queen Charlotte* in its discussion of African circulation. The [romance study](romance-genre.html) gives the observation windows, country weights and denominators used in its broader comparison.

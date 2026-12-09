@@ -1,3 +1,3 @@
 # African American Media
 
-[Collection, weekly figures, maps and public data](https://alpha60-devops.github.io/alpha60-african-american-media/).
+[Collection and itemized roster](https://alpha60-devops.github.io/alpha60-results-african-american-media/) · [Cohort graphs, tables and downloads](https://alpha60-devops.github.io/alpha60-results-african-american-media/docs/african-american-media.html)
