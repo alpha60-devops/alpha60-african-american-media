@@ -1,0 +1,228 @@
+sample,week,start,end,downloaders,coverage
+acolyte-101,1,2024-06-05,2024-06-11,2431982,no reported gap
+acolyte-101,2,2024-06-12,2024-06-18,4265211,no reported gap
+acolyte-101,3,2024-06-19,2024-06-25,5826379,no reported gap
+acolyte-101,4,2024-06-26,2024-07-02,7328681,no reported gap
+acolyte-101,5,2024-07-03,2024-07-09,8789654,no reported gap
+acolyte-101,6,2024-07-10,2024-07-16,10270335,no reported gap
+acolyte-101,7,2024-07-17,2024-07-23,11783918,no reported gap
+acolyte-101,8,2024-07-24,2024-07-30,13369090,no reported gap
+acolyte-101,9,2024-07-31,2024-08-06,14980646,no reported gap
+acolyte-101,10,2024-08-07,2024-08-13,16456039,no reported gap
+acolyte-101,11,2024-08-14,2024-08-20,17961738,no reported gap
+acolyte-101,12,2024-08-21,2024-08-27,19419094,no reported gap
+acolyte-101,13,2024-08-28,2024-09-03,20619671,no reported gap
+acolyte-101,14,2024-09-04,2024-09-10,21810447,no reported gap
+acolyte-101,15,2024-09-11,2024-09-17,22972976,no reported gap
+acolyte-101,16,2024-09-18,2024-09-24,24101028,no reported gap
+acolyte-101,17,2024-09-25,2024-10-01,25222542,no reported gap
+acolyte-101,18,2024-10-02,2024-10-08,26391228,no reported gap
+acolyte-101,19,2024-10-09,2024-10-15,27510956,no reported gap
+acolyte-101,20,2024-10-16,2024-10-22,28596634,no reported gap
+acolyte-101,21,2024-10-23,2024-10-29,29721804,no reported gap
+acolyte-101,22,2024-10-30,2024-11-05,30809277,no reported gap
+acolyte-101,23,2024-11-06,2024-11-12,31851473,no reported gap
+acolyte-101,24,2024-11-13,2024-11-19,32937299,no reported gap
+acolyte-101,25,2024-11-20,2024-11-26,34111561,no reported gap
+acolyte-101,26,2024-11-27,2024-12-03,35359424,no reported gap
+acolyte-107,1,2024-07-10,2024-07-16,855393,coverage unverified
+acolyte-107,2,2024-07-17,2024-07-23,2869558,coverage unverified
+acolyte-107,3,2024-07-24,2024-07-30,4876673,coverage unverified
+acolyte-107,4,2024-07-31,2024-08-06,6950606,coverage unverified
+acolyte-107,5,2024-08-07,2024-08-13,8771287,coverage unverified
+acolyte-107,6,2024-08-14,2024-08-20,10539788,coverage unverified
+acolyte-107,7,2024-08-21,2024-08-27,12269303,coverage unverified
+acolyte-107,8,2024-08-28,2024-09-03,13804254,coverage unverified
+acolyte-107,9,2024-09-04,2024-09-10,15329512,coverage unverified
+acolyte-107,10,2024-09-11,2024-09-17,16882884,coverage unverified
+acolyte-107,11,2024-09-18,2024-09-24,18332352,coverage unverified
+acolyte-107,12,2024-09-25,2024-10-01,19752043,coverage unverified
+acolyte-107,13,2024-10-02,2024-10-08,21163005,coverage unverified
+acolyte-107,14,2024-10-09,2024-10-15,22542327,coverage unverified
+acolyte-107,15,2024-10-16,2024-10-22,23913112,coverage unverified
+acolyte-107,16,2024-10-23,2024-10-29,25293035,coverage unverified
+acolyte-107,17,2024-10-30,2024-11-05,26644137,coverage unverified
+acolyte-107,18,2024-11-06,2024-11-12,28008712,coverage unverified
+acolyte-107,20,2024-11-20,2024-11-26,29534495,coverage unverified
+acolyte-107,21,2024-11-27,2024-12-03,31172835,coverage unverified
+acolyte-107,22,2024-12-04,2024-12-10,32422061,coverage unverified
+acolyte-107,23,2024-12-11,2024-12-17,33811927,coverage unverified
+acolyte-107,24,2024-12-18,2024-12-24,35259861,coverage unverified
+acolyte-107,25,2024-12-25,2024-12-31,37096037,coverage unverified
+acolyte-107,26,2025-01-01,2025-01-07,39519362,coverage unverified
+american-fiction,1,2024-02-06,2024-02-12,574607,no reported gap
+american-fiction,2,2024-02-13,2024-02-19,1108727,no reported gap
+american-fiction,3,2024-02-20,2024-02-26,1686141,no reported gap
+american-fiction,4,2024-02-27,2024-03-04,2428420,no reported gap
+american-fiction,5,2024-03-05,2024-03-11,3332604,no reported gap
+american-fiction,6,2024-03-12,2024-03-18,4299395,no reported gap
+american-fiction,7,2024-03-19,2024-03-25,5111013,no reported gap
+american-fiction,8,2024-03-26,2024-04-01,5733951,sampling gap
+american-fiction,9,2024-04-02,2024-04-08,6350327,no reported gap
+american-fiction,10,2024-04-09,2024-04-15,6972473,no reported gap
+american-fiction,11,2024-04-16,2024-04-22,7483402,sampling gap
+american-fiction,12,2024-04-23,2024-04-29,8192448,no reported gap
+american-fiction,13,2024-04-30,2024-05-06,8882942,no reported gap
+american-fiction,14,2024-05-07,2024-05-13,9625370,no reported gap
+american-fiction,15,2024-05-14,2024-05-20,10483980,no reported gap
+bear-03,1,2024-06-27,2024-07-03,1841815,no reported gap
+bear-03,2,2024-07-04,2024-07-10,3318319,no reported gap
+bear-03,3,2024-07-11,2024-07-17,4851786,no reported gap
+bear-03,4,2024-07-18,2024-07-24,6546869,no reported gap
+bear-03,5,2024-07-25,2024-07-31,8360942,no reported gap
+bear-03,6,2024-08-01,2024-08-07,10386402,no reported gap
+bear-03,7,2024-08-08,2024-08-14,12303448,no reported gap
+bear-03,8,2024-08-15,2024-08-21,14248634,no reported gap
+bear-03,9,2024-08-22,2024-08-28,16072269,no reported gap
+bear-03,10,2024-08-29,2024-09-04,17677014,no reported gap
+bear-03,11,2024-09-05,2024-09-11,19298007,no reported gap
+bear-03,12,2024-09-12,2024-09-18,20873664,no reported gap
+bear-03,13,2024-09-19,2024-09-25,22455902,no reported gap
+bear-03,14,2024-09-26,2024-10-02,23570117,no reported gap
+bear-03,15,2024-10-03,2024-10-09,25137477,no reported gap
+bear-03,16,2024-10-10,2024-10-16,26623519,no reported gap
+bear-03,17,2024-10-17,2024-10-23,28082240,no reported gap
+bear-03,18,2024-10-24,2024-10-30,29520959,no reported gap
+bear-03,19,2024-10-31,2024-11-06,30885393,no reported gap
+bear-03,20,2024-11-07,2024-11-13,32191707,no reported gap
+bear-03,21,2024-11-14,2024-11-20,33559490,no reported gap
+bear-03,22,2024-11-21,2024-11-27,35048847,no reported gap
+bear-03,23,2024-11-28,2024-12-04,36729297,no reported gap
+bear-03,24,2024-12-05,2024-12-11,38092690,no reported gap
+bear-03,25,2024-12-12,2024-12-18,39590747,sampling gap
+bear-03,26,2024-12-19,2024-12-25,41297233,no reported gap
+bear-03,27,2024-12-26,2025-01-01,43202928,sampling gap
+beverly-hills-cop-axel-f,1,2024-07-03,2024-07-09,1495818,no reported gap
+beverly-hills-cop-axel-f,2,2024-07-10,2024-07-16,2911285,sampling gap
+beverly-hills-cop-axel-f,3,2024-07-17,2024-07-23,4432698,no reported gap
+beverly-hills-cop-axel-f,4,2024-07-24,2024-07-30,6023551,no reported gap
+beverly-hills-cop-axel-f,5,2024-07-31,2024-08-06,7536565,no reported gap
+beverly-hills-cop-axel-f,6,2024-08-07,2024-08-13,8856141,no reported gap
+beverly-hills-cop-axel-f,7,2024-08-14,2024-08-20,10068083,sampling gap
+beverly-hills-cop-axel-f,8,2024-08-21,2024-08-27,11232451,no reported gap
+beverly-hills-cop-axel-f,9,2024-08-28,2024-09-03,12232813,no reported gap
+beverly-hills-cop-axel-f,10,2024-09-04,2024-09-10,13233152,no reported gap
+beverly-hills-cop-axel-f,11,2024-09-11,2024-09-17,14193668,no reported gap
+beverly-hills-cop-axel-f,12,2024-09-18,2024-09-24,15194970,no reported gap
+beverly-hills-cop-axel-f,13,2024-09-25,2024-10-01,16253265,no reported gap
+beverly-hills-cop-axel-f,14,2024-10-02,2024-10-08,17270050,no reported gap
+beverly-hills-cop-axel-f,15,2024-10-09,2024-10-15,18257536,no reported gap
+blink-twice,1,2024-09-18,2024-09-24,1249268,no reported gap
+blink-twice,2,2024-09-25,2024-10-01,2441929,no reported gap
+blink-twice,3,2024-10-02,2024-10-08,3578934,no reported gap
+blink-twice,4,2024-10-09,2024-10-15,4623570,no reported gap
+blink-twice,5,2024-10-16,2024-10-22,5574352,no reported gap
+blink-twice,6,2024-10-23,2024-10-29,6477362,no reported gap
+blink-twice,7,2024-10-30,2024-11-05,7346341,no reported gap
+blink-twice,8,2024-11-06,2024-11-12,8185326,no reported gap
+blink-twice,9,2024-11-13,2024-11-19,8997609,no reported gap
+blink-twice,10,2024-11-20,2024-11-26,9877625,no reported gap
+blink-twice,11,2024-11-27,2024-12-03,10755355,no reported gap
+blink-twice,12,2024-12-04,2024-12-10,11474162,no reported gap
+blink-twice,13,2024-12-11,2024-12-17,12238604,no reported gap
+blink-twice,14,2024-12-18,2024-12-24,13051671,no reported gap
+blink-twice,15,2024-12-25,2024-12-31,14362029,no reported gap
+blink-twice,16,2025-01-01,2025-01-07,15655873,no reported gap
+blink-twice,17,2025-01-08,2025-01-08,15820323,short final interval
+killer-2024,1,2024-08-23,2024-08-29,799754,no reported gap
+killer-2024,2,2024-08-30,2024-09-05,1498957,no reported gap
+killer-2024,3,2024-09-06,2024-09-12,2182809,no reported gap
+killer-2024,4,2024-09-13,2024-09-19,2828878,no reported gap
+killer-2024,5,2024-09-20,2024-09-26,3433712,no reported gap
+killer-2024,6,2024-09-27,2024-10-03,4061009,no reported gap
+killer-2024,7,2024-10-04,2024-10-10,4673729,no reported gap
+killer-2024,8,2024-10-11,2024-10-17,5263830,no reported gap
+killer-2024,9,2024-10-18,2024-10-24,5854941,no reported gap
+killer-2024,10,2024-10-25,2024-10-31,6432803,no reported gap
+killer-2024,11,2024-11-01,2024-11-07,6953726,no reported gap
+killer-2024,12,2024-11-08,2024-11-14,7468610,no reported gap
+killer-2024,13,2024-11-15,2024-11-21,8051804,no reported gap
+killer-2024,14,2024-11-22,2024-11-28,8637097,no reported gap
+killer-2024,15,2024-11-29,2024-12-05,9201828,no reported gap
+killer-2024,16,2024-12-06,2024-12-12,9695074,no reported gap
+killer-2024,17,2024-12-13,2024-12-14,9841840,short final interval
+madness-01,1,2024-11-28,2024-12-04,762899,no reported gap
+madness-01,2,2024-12-05,2024-12-11,1511974,no reported gap
+madness-01,3,2024-12-12,2024-12-18,2280966,no reported gap
+madness-01,4,2024-12-19,2024-12-25,3473643,no reported gap
+madness-01,5,2024-12-26,2025-01-01,5239443,no reported gap
+madness-01,6,2025-01-02,2025-01-08,6937888,no reported gap
+madness-01,7,2025-01-09,2025-01-15,8476722,sampling gap
+madness-01,8,2025-01-16,2025-01-22,10268904,no reported gap
+madness-01,9,2025-01-23,2025-01-29,12118511,no reported gap
+madness-01,10,2025-01-30,2025-02-05,13954351,no reported gap
+madness-01,11,2025-02-06,2025-02-12,15608313,no reported gap
+madness-01,12,2025-02-13,2025-02-19,17423518,no reported gap
+madness-01,13,2025-02-20,2025-02-26,19091621,no reported gap
+madness-01,14,2025-02-27,2025-03-05,20801958,no reported gap
+madness-01,15,2025-03-06,2025-03-12,22561907,no reported gap
+mr-and-mrs-smith-2024-01,1,2024-02-02,2024-02-08,929745,no reported gap
+mr-and-mrs-smith-2024-01,2,2024-02-09,2024-02-15,1858518,no reported gap
+mr-and-mrs-smith-2024-01,3,2024-02-16,2024-02-22,2771083,sampling gap
+mr-and-mrs-smith-2024-01,4,2024-02-23,2024-02-29,3697311,no reported gap
+mr-and-mrs-smith-2024-01,5,2024-03-01,2024-03-07,4968835,no reported gap
+mr-and-mrs-smith-2024-01,6,2024-03-08,2024-03-14,6346446,no reported gap
+mr-and-mrs-smith-2024-01,7,2024-03-15,2024-03-21,7623312,no reported gap
+mr-and-mrs-smith-2024-01,8,2024-03-22,2024-03-28,8774187,no reported gap
+mr-and-mrs-smith-2024-01,9,2024-03-29,2024-04-04,9622081,sampling gap
+mr-and-mrs-smith-2024-01,10,2024-04-05,2024-04-11,10532917,no reported gap
+mr-and-mrs-smith-2024-01,11,2024-04-12,2024-04-18,11487008,no reported gap
+mr-and-mrs-smith-2024-01,12,2024-04-19,2024-04-25,12417523,no reported gap
+mr-and-mrs-smith-2024-01,13,2024-04-26,2024-05-02,13475254,no reported gap
+mr-and-mrs-smith-2024-01,14,2024-05-03,2024-05-09,14617283,no reported gap
+mr-and-mrs-smith-2024-01,15,2024-05-10,2024-05-16,15772369,no reported gap
+mr-and-mrs-smith-2024-01,16,2024-05-17,2024-05-23,17001117,no reported gap
+mr-and-mrs-smith-2024-01,17,2024-05-24,2024-05-30,18179890,no reported gap
+silo-201,1,2024-11-15,2024-11-21,1309381,no reported gap
+silo-201,2,2024-11-22,2024-11-28,3564589,no reported gap
+silo-201,3,2024-11-29,2024-12-05,5368323,no reported gap
+silo-201,4,2024-12-06,2024-12-12,6914297,no reported gap
+silo-201,5,2024-12-13,2024-12-19,8349269,no reported gap
+silo-201,6,2024-12-20,2024-12-26,10132648,no reported gap
+silo-201,7,2024-12-27,2025-01-02,12467884,no reported gap
+silo-201,8,2025-01-03,2025-01-09,14602160,no reported gap
+silo-201,9,2025-01-10,2025-01-16,16781028,no reported gap
+silo-201,10,2025-01-17,2025-01-23,18897904,no reported gap
+silo-201,11,2025-01-24,2025-01-30,20929735,no reported gap
+silo-201,12,2025-01-31,2025-02-06,22896609,no reported gap
+silo-201,13,2025-02-07,2025-02-13,24791879,no reported gap
+silo-201,14,2025-02-14,2025-02-20,26790542,no reported gap
+silo-201,15,2025-02-21,2025-02-27,28707031,no reported gap
+silo-201,16,2025-02-28,2025-03-06,30493606,no reported gap
+silo-201,17,2025-03-07,2025-03-13,32258615,no reported gap
+silo-201,18,2025-03-14,2025-03-20,34061605,no reported gap
+silo-201,19,2025-03-21,2025-03-27,35828311,no reported gap
+silo-201,20,2025-03-28,2025-04-03,37511648,sampling gap
+silo-201,21,2025-04-04,2025-04-10,38932344,no reported gap
+silo-201,22,2025-04-11,2025-04-17,40371902,no reported gap
+silo-201,23,2025-04-18,2025-04-24,41853368,no reported gap
+silo-201,24,2025-04-25,2025-05-01,43362478,no reported gap
+silo-201,25,2025-05-02,2025-05-08,44868408,no reported gap
+silo-201,26,2025-05-09,2025-05-15,46319561,no reported gap
+snowpiercer-401,1,2024-07-20,2024-07-26,406116,sampling gap
+snowpiercer-401,2,2024-07-27,2024-08-02,1241880,no reported gap
+snowpiercer-401,3,2024-08-03,2024-08-09,2076031,no reported gap
+snowpiercer-401,4,2024-08-10,2024-08-16,2567935,sampling gap
+snowpiercer-401,5,2024-08-17,2024-08-23,3301660,sampling gap
+snowpiercer-401,6,2024-08-24,2024-08-30,4049289,no reported gap
+snowpiercer-401,7,2024-08-31,2024-09-06,4710037,no reported gap
+snowpiercer-401,8,2024-09-07,2024-09-13,5335700,no reported gap
+snowpiercer-401,9,2024-09-14,2024-09-20,6006589,no reported gap
+snowpiercer-401,10,2024-09-21,2024-09-27,6636589,no reported gap
+snowpiercer-401,11,2024-09-28,2024-10-04,7312286,no reported gap
+snowpiercer-401,12,2024-10-05,2024-10-11,7924716,no reported gap
+snowpiercer-401,13,2024-10-12,2024-10-18,8535684,no reported gap
+snowpiercer-401,14,2024-10-19,2024-10-25,9121731,no reported gap
+snowpiercer-401,15,2024-10-26,2024-11-01,9751213,no reported gap
+special-ops-lioness-201,1,2024-10-28,2024-11-03,863894,no reported gap
+special-ops-lioness-201,2,2024-11-04,2024-11-10,1628733,no reported gap
+special-ops-lioness-201,3,2024-11-11,2024-11-17,2305960,no reported gap
+special-ops-lioness-201,4,2024-11-18,2024-11-24,3009414,no reported gap
+special-ops-lioness-201,5,2024-11-25,2024-12-01,3701965,no reported gap
+special-ops-lioness-201,6,2024-12-02,2024-12-08,4281583,no reported gap
+special-ops-lioness-201,7,2024-12-09,2024-12-15,4856239,no reported gap
+special-ops-lioness-201,8,2024-12-16,2024-12-22,5368354,no reported gap
+special-ops-lioness-201,9,2024-12-23,2024-12-29,6318411,no reported gap
+special-ops-lioness-201,10,2024-12-30,2025-01-05,7190892,no reported gap
+special-ops-lioness-201,11,2025-01-06,2025-01-12,7904708,sampling gap
+special-ops-lioness-201,12,2025-01-13,2025-01-19,8742633,no reported gap

@@ -1,3 +1,3 @@
 # African American Media
 
-This is the original African American Media results repository. Its Git history and archived downloads are available here. [Current collection, figures and data](https://alpha60-devops.github.io/alpha60-african-american-media/) · [Active publication repository](https://github.com/alpha60-devops/alpha60-african-american-media)
+[Collection and itemized roster](https://alpha60-devops.github.io/alpha60-results-african-american-media/) · [Cohort graphs, tables and downloads](https://alpha60-devops.github.io/alpha60-results-african-american-media/docs/african-american-media.html)

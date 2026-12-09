@@ -1,0 +1,7 @@
+<h2>African American Media Objects</h2>
+<p>{{ site.data.publication.sample_count }} samples in the historical curated roster.</p>
+<details><summary>itemized</summary><div class="list-mo"><ul>
+{% for sample in site.data.publication.samples %}
+<li>{{ sample.sample | escape }} — {% if sample.audit_url %}<a href="{{ sample.audit_url | escape }}">{{ sample.source_year }} audit</a>{% else %}<a href="{{ sample.cumulative.url | escape }}">cumulative data</a> ({{ sample.start }} to {{ sample.end }}){% endif %}</li>
+{% endfor %}
+</ul></div></details>

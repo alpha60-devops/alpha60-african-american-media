@@ -1,0 +1,778 @@
+{
+  "sources": [
+    {
+      "repository": "alpha60-devops/alpha60-results-2017",
+      "revision": "fe1c0d7139ce5edf933535f5eb18c5a4f1034d0e",
+      "audit_pages": 44,
+      "audit_content_sha256": "3b26516eb05437cd46564f8aacb9badab2438e6c9aa662e5ea580dfac375e278"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2018",
+      "revision": "f4dd32b081e5daca3962e0e6614515e24ecf9565",
+      "audit_pages": 49,
+      "audit_content_sha256": "ced9653896950babc98088919bf594ff4f1cd850e268194b527f6fe5a809134b"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2019",
+      "revision": "02e8aecd5086fa6afc0d8dd9ecdca92f1b9631c1",
+      "audit_pages": 53,
+      "audit_content_sha256": "66bce73cab01a42ab9e664e5a27ea2085fa34bc8413333844e232d07872019d1"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2020",
+      "revision": "b787f2ea863310a71119b1d3c57e6bd8b02b9771",
+      "audit_pages": 52,
+      "audit_content_sha256": "62d61bdf56f68cb414dfbea12f9829921e4f0a3347e400703cb902bd6b06b70f"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2021",
+      "revision": "0771af164ae850b44e30aacbf5f2461f428d8362",
+      "audit_pages": 83,
+      "audit_content_sha256": "e3e8b78e8b6321bbfb6dcc2e6109c1ee329adb4f5e5811b93fae226651328359"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2022",
+      "revision": "2de33a73ef7c723173343ebe9c607f0e11d5569b",
+      "audit_pages": 69,
+      "audit_content_sha256": "bdd9e31606755f55bdfd2e4807fe6017c90108f69c3b4065581b03de12af309f"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2023",
+      "revision": "c9ad0eba68d9571bc77e6ae3b9863d1cc62b2d24",
+      "audit_pages": 71,
+      "audit_content_sha256": "2c7e1d54cf7a21626a05fb43df637961fac8034e839fa4037e36db1c292260fc"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2024",
+      "revision": "57007e589fef15fce09d558f902c7340a7d32dec",
+      "audit_pages": 69,
+      "audit_content_sha256": "2400e1f38cfabf255a4206f142587df922fc701ecaa3b0d017aae7f8161b4d73"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2025",
+      "revision": "c8288408a587bc500b241b544e2318c33e9fcfaf",
+      "audit_pages": 85,
+      "audit_content_sha256": "456e65f5d77d30d1322e2824787cc8556e4f5bbb6c4f787f10ec5565912d3e5e"
+    },
+    {
+      "repository": "alpha60-devops/alpha60-results-2026",
+      "revision": "d1f08c505b62648b7d2dd7d1d98fd35935506c2c",
+      "audit_pages": 98,
+      "audit_content_sha256": "509906939d2eb7317c4e7bdeca19b111526b014ee852427ab9d661e71078be0d"
+    }
+  ],
+  "records": [
+    {
+      "title": "#blackAF",
+      "key": "blackaf-01",
+      "year": 2020,
+      "sample_start": "2020-04-18",
+      "sample_end": "2020-05-29",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/blackaf-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Abbott Elementary",
+      "key": "abbott-elementary-113",
+      "year": 2022,
+      "sample_start": "2022-04-13",
+      "sample_end": "2022-06-21",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/abbott-elementary-113-sample-cache-audit.html"
+    },
+    {
+      "title": "All The Old Knives",
+      "key": "all-the-old-knives",
+      "year": 2022,
+      "sample_start": "2022-04-08",
+      "sample_end": "2022-06-23",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/all-the-old-knives-sample-cache-audit.html"
+    },
+    {
+      "title": "Altered Carbon",
+      "key": "altered-carbon-02",
+      "year": 2020,
+      "sample_start": "2020-02-28",
+      "sample_end": "2020-08-27",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/altered-carbon-02-sample-cache-audit.html"
+    },
+    {
+      "title": "American Fiction",
+      "key": "american-fiction",
+      "year": 2024,
+      "sample_start": "2024-02-06",
+      "sample_end": "2024-05-20",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/american-fiction-sample-cache-audit.html"
+    },
+    {
+      "title": "Atlanta",
+      "key": "atlanta-301",
+      "year": 2022,
+      "sample_start": "2022-03-25",
+      "sample_end": "2022-06-02",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/atlanta-301-sample-cache-audit.html"
+    },
+    {
+      "title": "Atlanta",
+      "key": "atlanta-410",
+      "year": 2022,
+      "sample_start": "2022-11-11",
+      "sample_end": "2023-01-19",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/atlanta-410-sample-cache-audit.html"
+    },
+    {
+      "title": "Beacon 23",
+      "key": "beacon-23-101",
+      "year": 2023,
+      "sample_start": "2023-11-12",
+      "sample_end": "2024-02-24",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/beacon-23-101-sample-cache-audit.html"
+    },
+    {
+      "title": "Beacon 23",
+      "key": "beacon-23-108",
+      "year": 2023,
+      "sample_start": "2023-12-17",
+      "sample_end": "2024-03-30",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/beacon-23-108-sample-cache-audit.html"
+    },
+    {
+      "title": "Beverly Hills Cop: Axel F",
+      "key": "beverly-hills-cop-axel-f",
+      "year": 2024,
+      "sample_start": "2024-07-03",
+      "sample_end": "2024-10-15",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/beverly-hills-cop-axel-f-sample-cache-audit.html"
+    },
+    {
+      "title": "Black Is King",
+      "key": "black-is-king",
+      "year": 2020,
+      "sample_start": "2020-07-31",
+      "sample_end": "2021-01-28",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/black-is-king-sample-cache-audit.html"
+    },
+    {
+      "title": "Black Monday",
+      "key": "black-monday-110",
+      "year": 2019,
+      "sample_start": "2019-04-01",
+      "sample_end": "2019-05-12",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/black-monday-110-sample-cache-audit.html"
+    },
+    {
+      "title": "Black Panther",
+      "key": "black-panther",
+      "year": 2018,
+      "sample_start": "2018-05-02",
+      "sample_end": "2018-06-22",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2018/docs/itemized/black-panther-sample-cache-audit.html"
+    },
+    {
+      "title": "Black Panther: Wakanda Forever",
+      "key": "black-panther-wakanda-forever",
+      "year": 2023,
+      "sample_start": "2023-01-31",
+      "sample_end": "2023-07-31",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/black-panther-wakanda-forever-sample-cache-audit.html"
+    },
+    {
+      "title": "Blink Twice",
+      "key": "blink-twice",
+      "year": 2024,
+      "sample_start": "2024-09-18",
+      "sample_end": "2025-01-08",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/blink-twice-sample-cache-audit.html"
+    },
+    {
+      "title": "Coming 2 America",
+      "key": "coming-2-america",
+      "year": 2021,
+      "sample_start": "2021-03-05",
+      "sample_end": "2021-03-27",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/coming-2-america-sample-cache-audit.html"
+    },
+    {
+      "title": "Da 5 Bloods",
+      "key": "da-5-bloods",
+      "year": 2020,
+      "sample_start": "2020-06-12",
+      "sample_end": "2020-08-20",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/da-5-bloods-sample-cache-audit.html"
+    },
+    {
+      "title": "Debris",
+      "key": "debris-113",
+      "year": 2021,
+      "sample_start": "2021-05-25",
+      "sample_end": "2021-08-02",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/debris-113-sample-cache-audit.html"
+    },
+    {
+      "title": "Dolemite Is My Name",
+      "key": "dolemite-is-my-name",
+      "year": 2019,
+      "sample_start": "2019-10-25",
+      "sample_end": "2019-12-05",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/dolemite-is-my-name-sample-cache-audit.html"
+    },
+    {
+      "title": "Dope Thief",
+      "key": "dope-thief-101",
+      "year": 2025,
+      "sample_start": "2025-03-14",
+      "sample_end": "2025-06-26",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/dope-thief-101-sample-cache-audit.html"
+    },
+    {
+      "title": "Duster",
+      "key": "duster-101",
+      "year": 2025,
+      "sample_start": "2025-05-16",
+      "sample_end": "2025-08-27",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/duster-101-sample-cache-audit.html"
+    },
+    {
+      "title": "Duster",
+      "key": "duster-106",
+      "year": 2025,
+      "sample_start": "2025-06-21",
+      "sample_end": "2025-10-04",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/duster-106-sample-cache-audit.html"
+    },
+    {
+      "title": "Euphoria",
+      "key": "euphoria-208",
+      "year": 2022,
+      "sample_start": "2022-02-28",
+      "sample_end": "2022-05-15",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/euphoria-208-sample-cache-audit.html"
+    },
+    {
+      "title": "Euphoria Special",
+      "key": "euphoria-special",
+      "year": 2020,
+      "sample_start": "2020-12-05",
+      "sample_end": "2021-03-19",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/euphoria-special-sample-cache-audit.html"
+    },
+    {
+      "title": "Falcon and Winter Soldier",
+      "key": "falcon-and-the-winter-soldier-101",
+      "year": 2021,
+      "sample_start": "2021-03-19",
+      "sample_end": "2021-05-27",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/falcon-and-the-winter-soldier-101-sample-cache-audit.html"
+    },
+    {
+      "title": "Falcon and Winter Soldier",
+      "key": "falcon-and-the-winter-soldier-106",
+      "year": 2021,
+      "sample_start": "2021-04-23",
+      "sample_end": "2021-08-05",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/falcon-and-the-winter-soldier-106-sample-cache-audit.html"
+    },
+    {
+      "title": "Full Circle",
+      "key": "full-circle-01",
+      "year": 2023,
+      "sample_start": "2023-07-14",
+      "sample_end": "2023-11-03",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/full-circle-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Gen V",
+      "key": "gen-v-101",
+      "year": 2023,
+      "sample_start": "2023-09-29",
+      "sample_end": "2024-03-28",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/gen-v-101-sample-cache-audit.html"
+    },
+    {
+      "title": "Gen V",
+      "key": "gen-v-201",
+      "year": 2025,
+      "sample_start": "2025-09-17",
+      "sample_end": "2026-03-17",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/gen-v-201-sample-cache-audit.html"
+    },
+    {
+      "title": "Gen V",
+      "key": "gen-v-206",
+      "year": 2025,
+      "sample_start": "2025-10-08",
+      "sample_end": "2026-04-14",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/gen-v-206-sample-cache-audit.html"
+    },
+    {
+      "title": "Hamilton",
+      "key": "hamilton",
+      "year": 2020,
+      "sample_start": "2020-07-03",
+      "sample_end": "2020-12-31",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/hamilton-sample-cache-audit.html"
+    },
+    {
+      "title": "High Fidelity",
+      "key": "high-fidelity-01",
+      "year": 2020,
+      "sample_start": "2020-02-14",
+      "sample_end": "2020-08-13",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/high-fidelity-01-sample-cache-audit.html"
+    },
+    {
+      "title": "High Flying Bird",
+      "key": "high-flying-bird",
+      "year": 2019,
+      "sample_start": "2019-02-08",
+      "sample_end": "2019-03-14",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/high-flying-bird-sample-cache-audit.html"
+    },
+    {
+      "title": "Highest 2 Lowest",
+      "key": "highest-2-lowest",
+      "year": 2025,
+      "sample_start": "2025-09-05",
+      "sample_end": "2026-03-05",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/highest-2-lowest-sample-cache-audit.html"
+    },
+    {
+      "title": "His And Hers",
+      "key": "his-and-hers-2026-01",
+      "year": 2026,
+      "sample_start": "2026-01-08",
+      "sample_end": "2026-07-08",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/his-and-hers-2026-01-sample-cache-audit.html"
+    },
+    {
+      "title": "I'm A Virgo",
+      "key": "im-a-virgo-01",
+      "year": 2023,
+      "sample_start": "2023-06-23",
+      "sample_end": "2023-08-31",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/im-a-virgo-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Industry",
+      "key": "industry-401",
+      "year": 2026,
+      "sample_start": "2026-01-12",
+      "sample_end": "2026-04-26",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/industry-401-sample-cache-audit.html"
+    },
+    {
+      "title": "Intergalactic",
+      "key": "intergalactic-01",
+      "year": 2021,
+      "sample_start": "2021-05-01",
+      "sample_end": "2021-07-09",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/intergalactic-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Ironheart",
+      "key": "ironheart-01",
+      "year": 2025,
+      "sample_start": "2025-06-25",
+      "sample_end": "2025-12-23",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/ironheart-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Jeen Yuhs",
+      "key": "jeen-yuhs-01",
+      "year": 2022,
+      "sample_start": "2022-03-04",
+      "sample_end": "2022-05-19",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/jeen-yuhs-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Kimi",
+      "key": "kimi",
+      "year": 2022,
+      "sample_start": "2022-02-11",
+      "sample_end": "2022-06-02",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/kimi-sample-cache-audit.html"
+    },
+    {
+      "title": "Kindred",
+      "key": "kindred-01",
+      "year": 2022,
+      "sample_start": "2022-12-13",
+      "sample_end": "2023-02-20",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/kindred-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Lovecraft Country",
+      "key": "lovecraft-country-101",
+      "year": 2020,
+      "sample_start": "2020-08-17",
+      "sample_end": "2020-10-25",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/lovecraft-country-101-sample-cache-audit.html"
+    },
+    {
+      "title": "Luke Cage",
+      "key": "luke-cage-02",
+      "year": 2018,
+      "sample_start": "2018-06-22",
+      "sample_end": "2018-10-04",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2018/docs/itemized/luke-cage-02-sample-cache-audit.html"
+    },
+    {
+      "title": "Malcolm & Marie",
+      "key": "malcolm-and-marie",
+      "year": 2021,
+      "sample_start": "2021-02-05",
+      "sample_end": "2021-04-15",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/malcolm-and-marie-sample-cache-audit.html"
+    },
+    {
+      "title": "Mid Century Modern",
+      "key": "mid-century-modern-01",
+      "year": 2025,
+      "sample_start": "2025-03-29",
+      "sample_end": "2025-07-11",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/mid-century-modern-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Mother/Android",
+      "key": "mother-android",
+      "year": 2021,
+      "sample_start": "2021-12-17",
+      "sample_end": "2022-02-25",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/mother-android-sample-cache-audit.html"
+    },
+    {
+      "title": "Mr. & Mrs. Smith",
+      "key": "mr-and-mrs-smith-2024-01",
+      "year": 2024,
+      "sample_start": "2024-02-02",
+      "sample_end": "2024-05-30",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/mr-and-mrs-smith-2024-01-sample-cache-audit.html"
+    },
+    {
+      "title": "No Sudden Move",
+      "key": "no-sudden-move",
+      "year": 2021,
+      "sample_start": "2021-07-01",
+      "sample_end": "2021-09-08",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/no-sudden-move-sample-cache-audit.html"
+    },
+    {
+      "title": "One Night In Miami",
+      "key": "one-night-in-miami",
+      "year": 2021,
+      "sample_start": "2021-01-15",
+      "sample_end": "2021-03-25",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/one-night-in-miami-sample-cache-audit.html"
+    },
+    {
+      "title": "Oprah With Meghan and Harry",
+      "key": "oprah-meghan-harry",
+      "year": 2021,
+      "sample_start": "2021-03-08",
+      "sample_end": "2021-05-16",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/oprah-meghan-harry-sample-cache-audit.html"
+    },
+    {
+      "title": "Orange Is The New Black",
+      "key": "orange-is-the-new-black-06",
+      "year": 2018,
+      "sample_start": "2018-07-27",
+      "sample_end": "2018-09-14",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2018/docs/itemized/orange-is-the-new-black-06-sample-cache-audit.html"
+    },
+    {
+      "title": "Orange Is The New Black",
+      "key": "orange-is-the-new-black-07",
+      "year": 2019,
+      "sample_start": "2019-07-26",
+      "sample_end": "2019-10-03",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/orange-is-the-new-black-07-sample-cache-audit.html"
+    },
+    {
+      "title": "Outside The Wire",
+      "key": "outside-the-wire",
+      "year": 2021,
+      "sample_start": "2021-01-15",
+      "sample_end": "2021-03-25",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/outside-the-wire-sample-cache-audit.html"
+    },
+    {
+      "title": "Pose",
+      "key": "pose-307",
+      "year": 2021,
+      "sample_start": "2021-06-07",
+      "sample_end": "2021-08-15",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/pose-307-sample-cache-audit.html"
+    },
+    {
+      "title": "Random Acts of Flyness",
+      "key": "random-acts-of-flyness-106",
+      "year": 2018,
+      "sample_start": "2018-09-08",
+      "sample_end": "2018-09-29",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2018/docs/itemized/random-acts-of-flyness-106-sample-cache-audit.html"
+    },
+    {
+      "title": "Sean Combs: The Reckoning",
+      "key": "sean-combs-the-reckoning",
+      "year": 2025,
+      "sample_start": "2025-12-02",
+      "sample_end": "2026-06-01",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/sean-combs-the-reckoning-sample-cache-audit.html"
+    },
+    {
+      "title": "Silo",
+      "key": "silo-201",
+      "year": 2024,
+      "sample_start": "2024-11-15",
+      "sample_end": "2025-05-15",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/silo-201-sample-cache-audit.html"
+    },
+    {
+      "title": "Sinners",
+      "key": "sinners-2025",
+      "year": 2025,
+      "sample_start": "2025-05-30",
+      "sample_end": "2025-11-28",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/sinners-2025-sample-cache-audit.html"
+    },
+    {
+      "title": "Sly Lives",
+      "key": "sly-lives",
+      "year": 2025,
+      "sample_start": "2025-02-14",
+      "sample_end": "2025-05-29",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/sly-lives-sample-cache-audit.html"
+    },
+    {
+      "title": "Snowpiercer",
+      "key": "snowpiercer-401",
+      "year": 2024,
+      "sample_start": "2024-07-20",
+      "sample_end": "2024-11-01",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/snowpiercer-401-sample-cache-audit.html"
+    },
+    {
+      "title": "Special Ops Lioness",
+      "key": "special-ops-lioness-201",
+      "year": 2024,
+      "sample_start": "2024-10-28",
+      "sample_end": "2025-01-19",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/special-ops-lioness-201-sample-cache-audit.html"
+    },
+    {
+      "title": "Spider Man Across The Spider Verse",
+      "key": "spider-man-across-the-spider-verse",
+      "year": 2023,
+      "sample_start": "2023-08-07",
+      "sample_end": "2024-02-05",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/spider-man-across-the-spider-verse-sample-cache-audit.html"
+    },
+    {
+      "title": "Star Trek Discovery",
+      "key": "star-trek-discovery-101",
+      "year": 2017,
+      "sample_start": "2017-09-25",
+      "sample_end": "2017-10-21",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/itemized/star-trek-discovery-101-sample-cache-audit.html"
+    },
+    {
+      "title": "Star Trek Discovery",
+      "key": "star-trek-discovery-201",
+      "year": 2019,
+      "sample_start": "2019-01-18",
+      "sample_end": "2019-02-14",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/star-trek-discovery-201-sample-cache-audit.html"
+    },
+    {
+      "title": "Summer of Soul",
+      "key": "summer-of-soul",
+      "year": 2021,
+      "sample_start": "2021-07-03",
+      "sample_end": "2021-09-10",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/summer-of-soul-sample-cache-audit.html"
+    },
+    {
+      "title": "Tenet",
+      "key": "tenet",
+      "year": 2020,
+      "sample_start": "2020-08-30",
+      "sample_end": "2021-02-27",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/tenet-sample-cache-audit.html"
+    },
+    {
+      "title": "The Acolyte",
+      "key": "acolyte-101",
+      "year": 2024,
+      "sample_start": "2024-06-05",
+      "sample_end": "2024-12-03",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/acolyte-101-sample-cache-audit.html"
+    },
+    {
+      "title": "The Acolyte",
+      "key": "acolyte-107",
+      "year": 2026,
+      "sample_start": "2026-05-04",
+      "sample_end": "2026-08-25",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2026/docs/itemized/acolyte-107-sample-cache-audit.html"
+    },
+    {
+      "title": "The Acolyte",
+      "key": "acolyte-107",
+      "year": 2024,
+      "sample_start": "2026-05-04",
+      "sample_end": "2026-07-26",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/acolyte-107-sample-cache-audit.html"
+    },
+    {
+      "title": "The Bear",
+      "key": "bear-02",
+      "year": 2023,
+      "sample_start": "2023-06-22",
+      "sample_end": "2023-12-20",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/bear-02-sample-cache-audit.html"
+    },
+    {
+      "title": "The Bear",
+      "key": "bear-03",
+      "year": 2024,
+      "sample_start": "2024-06-27",
+      "sample_end": "2025-01-01",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/bear-03-sample-cache-audit.html"
+    },
+    {
+      "title": "The Bear",
+      "key": "bear-04",
+      "year": 2025,
+      "sample_start": "2025-06-26",
+      "sample_end": "2025-12-31",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2025/docs/itemized/bear-04-sample-cache-audit.html"
+    },
+    {
+      "title": "The Changeling",
+      "key": "changeling-108",
+      "year": 2023,
+      "sample_start": "2023-10-13",
+      "sample_end": "2023-12-21",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/changeling-108-sample-cache-audit.html"
+    },
+    {
+      "title": "The Good Fight",
+      "key": "good-fight-301",
+      "year": 2019,
+      "sample_start": "2019-03-15",
+      "sample_end": "2019-04-18",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/good-fight-301-sample-cache-audit.html"
+    },
+    {
+      "title": "The Good Fight",
+      "key": "good-fight-407",
+      "year": 2020,
+      "sample_start": "2020-05-28",
+      "sample_end": "2020-07-08",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/good-fight-407-sample-cache-audit.html"
+    },
+    {
+      "title": "The Harder They Fall",
+      "key": "harder-they-fall",
+      "year": 2021,
+      "sample_start": "2021-11-03",
+      "sample_end": "2022-01-11",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/harder-they-fall-sample-cache-audit.html"
+    },
+    {
+      "title": "The Killer 2024",
+      "key": "killer-2024",
+      "year": 2024,
+      "sample_start": "2024-08-23",
+      "sample_end": "2024-12-14",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/killer-2024-sample-cache-audit.html"
+    },
+    {
+      "title": "The Lovebirds",
+      "key": "lovebirds",
+      "year": 2020,
+      "sample_start": "2020-05-22",
+      "sample_end": "2020-07-30",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/lovebirds-sample-cache-audit.html"
+    },
+    {
+      "title": "The Madness",
+      "key": "madness-01",
+      "year": 2024,
+      "sample_start": "2024-11-28",
+      "sample_end": "2025-03-12",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/madness-01-sample-cache-audit.html"
+    },
+    {
+      "title": "The Witcher Blood Origin",
+      "key": "witcher-blood-origin-01",
+      "year": 2022,
+      "sample_start": "2022-12-26",
+      "sample_end": "2023-03-05",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/witcher-blood-origin-01-sample-cache-audit.html"
+    },
+    {
+      "title": "They Cloned Tyrone",
+      "key": "they-cloned-tyrone",
+      "year": 2023,
+      "sample_start": "2023-07-21",
+      "sample_end": "2023-09-28",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/they-cloned-tyrone-sample-cache-audit.html"
+    },
+    {
+      "title": "True Detective",
+      "key": "true-detective-301",
+      "year": 2019,
+      "sample_start": "2019-01-14",
+      "sample_end": "2019-02-10",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/true-detective-301-sample-cache-audit.html"
+    },
+    {
+      "title": "True Detective",
+      "key": "true-detective-308",
+      "year": 2019,
+      "sample_start": "2019-02-25",
+      "sample_end": "2019-04-14",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/true-detective-308-sample-cache-audit.html"
+    },
+    {
+      "title": "Twisted Metal",
+      "key": "twisted-metal-01",
+      "year": 2023,
+      "sample_start": "2023-07-27",
+      "sample_end": "2023-11-08",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/twisted-metal-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Underground Railroad",
+      "key": "underground-railroad-01",
+      "year": 2021,
+      "sample_start": "2021-05-14",
+      "sample_end": "2021-07-22",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2021/docs/itemized/underground-railroad-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Upload",
+      "key": "upload-01",
+      "year": 2020,
+      "sample_start": "2020-05-01",
+      "sample_end": "2020-07-09",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2020/docs/itemized/upload-01-sample-cache-audit.html"
+    },
+    {
+      "title": "Watchmen",
+      "key": "watchmen-104",
+      "year": 2019,
+      "sample_start": "2019-11-11",
+      "sample_end": "2019-12-15",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/watchmen-104-sample-cache-audit.html"
+    },
+    {
+      "title": "Watchmen",
+      "key": "watchmen-109",
+      "year": 2019,
+      "sample_start": "2019-12-16",
+      "sample_end": "2020-02-23",
+      "url": "https://alpha60-devops.github.io/alpha60-results-2019/docs/itemized/watchmen-109-sample-cache-audit.html"
+    }
+  ]
+}
